@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="296" viewBox="0 0 900 296" role="img" aria-label="Earth Observation Empirical Benchmark Charts">
+  <style>
+    .bg { fill: #fbfbfa; stroke: #dfe3e6; stroke-width: 1.2; }
+    .panel { fill: #ffffff; stroke: #dfe3e6; stroke-width: 1; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #18222c; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 10px; fill: #5a6774; }
+    .axis-lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #263238; }
+    .val { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.8px; font-weight: 600; fill: #18222c; }
+    .foot { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #1b4965; }
+    .grid { stroke: #edf0f2; stroke-width: 1; }
+    .zero { stroke: #90a4ae; stroke-width: 1.1; stroke-dasharray: 3,2; }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="898" height="294" rx="6"/>
+
+  <!-- ================= PANEL 1: CROSS-CLIMATE SPATIAL CV ACCURACY ================= -->
+  <rect class="panel" x="12" y="12" width="282" height="272" rx="5"/>
+  <text class="title" x="24" y="34">1. Spatial Block CV Accuracy (2026)</text>
+  <text class="sub" x="24" y="49">5-Fold (3 km blocks) | Sentinel-2 10 m</text>
+
+  <!-- Vertical grid lines (x0=66, 1.7px per 1%) -->
+  <line class="grid" x1="66" y1="62" x2="66" y2="238"/>
+  <line class="grid" x1="151" y1="62" x2="151" y2="238"/>
+  <line class="grid" x1="202" y1="62" x2="202" y2="238"/>
+
+  <!-- GTB -->
+  <text class="axis-lbl" x="24" y="83">GTB</text>
+  <rect x="66" y="68" width="127" height="11" rx="2" fill="#1b4965"/>
+  <text class="val" x="198" y="77">74.7%</text>
+  <rect x="66" y="81" width="108" height="11" rx="2" fill="#d97724"/>
+  <text class="val" x="179" y="90">63.3%</text>
+
+  <!-- SVM -->
+  <text class="axis-lbl" x="24" y="127">SVM</text>
+  <rect x="66" y="112" width="126" height="11" rx="2" fill="#1b4965"/>
+  <text class="val" x="197" y="121">74.1%</text>
+  <rect x="66" y="125" width="108" height="11" rx="2" fill="#d97724"/>
+  <text class="val" x="179" y="134">63.7%</text>
+
+  <!-- RF -->
+  <text class="axis-lbl" x="24" y="171">RF</text>
+  <rect x="66" y="156" width="125" height="11" rx="2" fill="#1b4965"/>
+  <text class="val" x="196" y="165">73.7%</text>
+  <rect x="66" y="169" width="107" height="11" rx="2" fill="#d97724"/>
+  <text class="val" x="178" y="178">63.1%</text>
+
+  <!-- CART -->
+  <text class="axis-lbl" x="24" y="215">CART</text>
+  <rect x="66" y="200" width="115" height="11" rx="2" fill="#1b4965"/>
+  <text class="val" x="186" y="209">67.6%</text>
+  <rect x="66" y="213" width="95" height="11" rx="2" fill="#d97724"/>
+  <text class="val" x="166" y="222">56.1%</text>
+
+  <!-- Legend & stat -->
+  <rect x="24" y="245" width="9" height="9" rx="1.5" fill="#1b4965"/>
+  <text class="sub" x="37" y="253">Leipzig (DE)</text>
+  <rect x="108" y="245" width="9" height="9" rx="1.5" fill="#d97724"/>
+  <text class="sub" x="121" y="253">Miandoab (IR)</text>
+  <text class="foot" x="24" y="271">Mean gap: +14.3 pp (Wilcoxon p = 0.0078)</text>
+
+  <!-- ================= PANEL 2: FRAGSTATS PATCH COUNT DIVERGENCE ================= -->
+  <rect class="panel" x="309" y="12" width="282" height="272" rx="5"/>
+  <text class="title" x="321" y="34">2. FRAGSTATS Patch Divergence (NP)</text>
+  <text class="sub" x="321" y="49">Same 10 m Image (Leipzig 2026, PLAND ~45%)</text>
+
+  <line class="grid" x1="363" y1="62" x2="363" y2="235"/>
+  <line class="grid" x1="423" y1="62" x2="423" y2="235"/>
+  <line class="grid" x1="483" y1="62" x2="483" y2="235"/>
+
+  <!-- SVM: 27,427 -->
+  <text class="axis-lbl" x="321" y="88">SVM</text>
+  <rect x="363" y="75" width="25" height="18" rx="2.5" fill="#5c6bc0"/>
+  <text class="val" x="394" y="88">27,427 patches</text>
+
+  <!-- GTB: 76,513 -->
+  <text class="axis-lbl" x="321" y="131">GTB</text>
+  <rect x="363" y="118" width="69" height="18" rx="2.5" fill="#1e5641"/>
+  <text class="val" x="438" y="131">76,513 (2.8x)</text>
+
+  <!-- RF: 77,806 -->
+  <text class="axis-lbl" x="321" y="174">RF</text>
+  <rect x="363" y="161" width="70" height="18" rx="2.5" fill="#2e7d52"/>
+  <text class="val" x="439" y="174">77,806 (2.8x)</text>
+
+  <!-- CART: 135,919 -->
+  <text class="axis-lbl" x="321" y="217">CART</text>
+  <rect x="363" y="204" width="122" height="18" rx="2.5" fill="#c62828"/>
+  <text class="val" x="491" y="217">135.9k (5.0x)</text>
+
+  <text class="sub" x="321" y="253">PLAND invariant (Friedman p = 0.522)</text>
+  <text class="foot" x="321" y="271">NP / PD / AREA_MN: p &lt; 0.0001 (W = 0.925)</text>
+
+  <!-- ================= PANEL 3: LAKE URMIA 42-YR HINDCAST AUDIT ================= -->
+  <rect class="panel" x="606" y="12" width="282" height="272" rx="5"/>
+  <text class="title" x="618" y="34">3. Lake Urmia Hindcast (2018-2026)</text>
+  <text class="sub" x="618" y="49">2,886.7 km&#178; | GEE S2 + SRTM (90.3% OA)</text>
+
+  <!-- Zero axis at x=772 (scale 1.25px per 1%) -->
+  <line class="zero" x1="772" y1="62" x2="772" y2="238"/>
+
+  <!-- Orchards Observed +11.0% -->
+  <text class="axis-lbl" x="618" y="82">Orchard Obs</text>
+  <rect x="772" y="71" width="26" height="14" rx="2" fill="#1e5641"/>
+  <text class="val" x="802" y="82">+11.0%</text>
+
+  <!-- Orchards Projected -6.1% -->
+  <text class="axis-lbl" x="618" y="112">Orchard Proj</text>
+  <rect x="757" y="101" width="15" height="14" rx="2" fill="#90a4ae"/>
+  <text class="val" x="716" y="112">-6.1%</text>
+
+  <!-- Annual Crops -8.7% -->
+  <text class="axis-lbl" x="618" y="142">Annual Crop</text>
+  <rect x="751" y="131" width="21" height="14" rx="2" fill="#d97724"/>
+  <text class="val" x="710" y="142">-8.7%</text>
+
+  <!-- Built-up +11.6% -->
+  <text class="axis-lbl" x="618" y="172">Built-up</text>
+  <rect x="772" y="161" width="28" height="14" rx="2" fill="#1b4965"/>
+  <text class="val" x="804" y="172">+11.6%</text>
+
+  <!-- 2022 Drought Rangeland -34.1% -->
+  <text class="axis-lbl" x="618" y="202">22 Rangeland</text>
+  <rect x="729" y="191" width="43" height="14" rx="2" fill="#c62828"/>
+  <text class="val" x="684" y="202">-34.1%</text>
+
+  <!-- 2026 Rangeland Rebound +64.1% -->
+  <text class="axis-lbl" x="618" y="232">26 Rebound</text>
+  <rect x="772" y="221" width="56" height="14" rx="2" fill="#2e7d52"/>
+  <text class="val" x="833" y="232">+64.1%</text>
+
+  <text class="sub" x="618" y="253">Auditing 2032 TerrSet CA-Markov forecast</text>
+  <text class="foot" x="618" y="271">Kappa = 0.8867 (n = 350 validation pts)</text>
+</svg>
